@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="232" viewBox="0 0 1080 232" role="img" aria-labelledby="title">
+  <title id="title">Aaron Tagapan — IT operations, application support and QA</title>
+  <rect width="1080" height="232" rx="16" fill="#070a12"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="46" y="106" font-size="66" font-weight="700" letter-spacing="-2" fill="#ebeff7">Aaron Tagapan<tspan fill="#ffb45c">.</tspan></text>
+    <text x="49" y="164" font-size="28" fill="#b9cce7">IT operations · Application support · QA</text>
+  </g>
+  <g fill="#101b30" stroke-linejoin="round" stroke-width="2.5">
+    <path d="M762 150l128-49 128 49-128 49z" stroke="#688cbd"/>
+    <path d="M762 116l128-49 128 49-128 49z" stroke="#97b7e6"/>
+    <path d="M762 82l128-49 128 49-128 49z" stroke="#ffb45c"/>
+    <path d="M855 82l35-14 35 14-35 14z" fill="#ffb45c"/>
+  </g>
+</svg>
